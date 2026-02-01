@@ -1,0 +1,8 @@
+.timeline{ display:flex; flex-direction:column; gap:18px }
+.entry{ display:flex; gap:16px; align-items:flex-start }
+.dot{ width:12px; height:12px; border-radius:6px; background:var(--accent); margin-top:8px; flex-shrink:0 }
+.body{ padding-right:16px }
+.meta{ color:var(--soft); font-family:var(--mono) }
+.org{ color:var(--muted-text) }
+.date{ font-size:13px; color:var(--muted-text); margin-top:4px; }
+.desc{ margin-top:8px; color:var(--muted-text) }

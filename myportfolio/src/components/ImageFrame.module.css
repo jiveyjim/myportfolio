@@ -1,0 +1,13 @@
+.frame{
+  display:inline-block;
+  border-radius:12px;
+  padding:8px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.03);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.frame:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(0,0,0,0.5) }
+.img{ display:block; width:100%; height:auto; border-radius:8px; }
+.frame[data-size="small"]{ width:180px }
+.frame[data-size="medium"]{ width:260px }
+.frame[data-size="large"]{ width:360px }

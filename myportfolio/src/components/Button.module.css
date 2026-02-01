@@ -1,0 +1,11 @@
+.button{
+  font-family:var(--mono);
+  color:var(--accent);
+  border:1px solid var(--accent);
+  padding:10px 14px;
+  border-radius:8px;
+  background:transparent;
+  cursor:pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.button:hover{ transform:translateY(-3px); box-shadow:0 12px 30px rgba(31,122,101,0.12); }
